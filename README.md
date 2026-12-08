@@ -51,8 +51,6 @@
 │   ├── E4-metodologia/
 │   ├── E5-desenvolvimento/
 │   └── E6-entrega-final/
-├── diagramas/  ← .miro + exportações PNG/SVG
-├── prototipos/  ← exportações/links do Figma
 └── src/  ← link do site
 ```
 ​
