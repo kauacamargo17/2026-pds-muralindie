@@ -49,10 +49,11 @@
 │   ├── E2-introducao/
 │   ├── E3-fundamentacao-teorica/
 │   ├── E4-metodologia/
-│   └── E5-desenvolvimento/
+│   ├── E5-desenvolvimento/
+│   └── E6-entrega-final/
 ├── diagramas/  ← .miro + exportações PNG/SVG
 ├── prototipos/  ← exportações/links do Figma
-└── src/  ← código-fonte do sistema
+└── src/  ← link do site
 ```
 ​
 > A estrutura completa e o passo a passo estão em **`GUIA-DO-REPOSITORIO.md`**. Cada pasta de entrega usa o **Modelo de Entrega** (`_TEMPLATE-ENTREGA.md`).
