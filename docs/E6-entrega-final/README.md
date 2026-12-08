@@ -26,7 +26,6 @@ A plataforma foi planejada para oferecer recursos como:
 - Pesquisa e visualização de projetos;
 - Pesquisa e visualização de usuários;
 - Interação por meio de feedbacks;
-- Denúncia de conteúdos ou usuários;
 - Recursos administrativos para análise de denúncias e moderação.
 
 *Observação: a lista deve refletir as funcionalidades efetivamente implementadas na versão final do sistema.*
